@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio | Phạm Tuấn Đạt</title>
+  <meta name="description" content="Portfolio cá nhân - Software Developer Intern" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+  <!-- Background bubbles -->
+  <div class="bg" aria-hidden="true">
+    <span class="blob b1"></span>
+    <span class="blob b2"></span>
+    <span class="blob b3"></span>
+    <span class="blob b4"></span>
+    <span class="blob b5"></span>
+  </div>
+
+  <!-- Navbar -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="brand" href="#top" aria-label="Go to top">
+        <span class="brand__dot"></span>
+        <span class="brand__text">Dat.dev</span>
+      </a>
+
+      <nav class="menu" id="menu" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main id="top" class="container">
+    <section class="hero">
+      <div class="hero__left">
+        <p class="badge">Software Developer Intern</p>
+
+        <h1 class="title">
+          Hi, I’m <span class="grad">Phạm Tuấn Đạt</span>
+        </h1>
+
+        <p class="subtitle">
+          <span class="typing" id="typing"></span>
+          <span class="caret" aria-hidden="true">|</span>
+        </p>
+
+        <p class="desc">
+          IT Student @ TDTU • C# / Java / Python • Web, Windows Forms, Unity •
+          mạnh về <b>tư duy giải quyết vấn đề</b> và <b>thuật toán</b>, đồng thời nổi bật về <b>Frontend/UI</b>.
+          Mục tiêu: phát triển phần mềm “gọn - đẹp - chạy được” và dễ mở rộng.
+        </p>
+
+        <div class="cta">
+          <a class="btn btn--primary" href="#projects">View Projects</a>
+          <div class="cv-actions">
+          <a class="btn btn--ghost" href="assets/cv/Pham-Tuan-Dat-CV.pdf" target="_blank" rel="noreferrer">
+            View CV
+          </a>
+          <a class="btn btn--primary" href="assets/cv/Pham-Tuan-Dat-CV.pdf" download>
+            Download CV
+          </a>
+        </div>
+
+          <a class="btn btn--ghost" href="https://github.com/tuandatpham180104-tech" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+
+        <div class="quick">
+          <button class="chip" data-copy="tuandatpham180104@gmail.com">Copy Email</button>
+          <button class="chip" id="scrollDown">Scroll ↓</button>
+        </div>
+      </div>
+
+      <div class="hero__right">
+        <div class="card">
+          <div class="card__top">
+            <div class="avatar">
+              <img src="assets/img/avatar.png" alt="Avatar" />
+            </div>
+            <div class="mini">
+              <p class="mini__name">Phạm Tuấn Đạt</p>
+              <p class="mini__role">Intern • Developer</p>
+            </div>
+          </div>
+
+          <div class="stats">
+            <div class="stat">
+              <p class="stat__num">3+</p>
+              <p class="stat__label">Projects</p>
+            </div>
+            <div class="stat">
+              <p class="stat__num">C#</p>
+              <p class="stat__label">Main stack</p>
+            </div>
+            <div class="stat">
+              <p class="stat__num">UI/UX</p>
+              <p class="stat__label">Focus</p>
+            </div>
+          </div>
+
+          <div class="card__actions">
+            <a class="btn btn--small btn--primary" href="#contact">Hire / Contact</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="section__head">
+        <h2>About</h2>
+      </div>
+
+      <div class="grid2">
+        <div class="panel">
+          <h3>Summary</h3>
+          <p>
+            Mình là sinh viên CNTT (TDTU) định hướng <b>Software Developer</b>. Mình có nền tảng tốt về
+            <b>thuật toán</b> và <b>tư duy giải quyết vấn đề</b>, đồng thời làm mạnh <b>Frontend/UI</b> để tạo trải nghiệm người dùng tốt.
+            Mình đã thực hiện các dự án có <b>CRUD</b>, <b>tích hợp cơ sở dữ liệu</b>, phân tách module rõ ràng, và làm việc nhóm với Git.
+          </p>
+        </div>
+
+        <div class="panel">
+          <h3>Highlights</h3>
+          <ul class="list">
+            <li>Frontend: HTML/CSS/JS, Bootstrap, Blade</li>
+            <li>Backend: C# (WinForms/.NET), Java (cơ bản), Python</li>
+            <li>Database: SQL Server, MySQL</li>
+            <li>Tooling: Git, GitHub, GitLab</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="section__head">
+        <h2>Projects</h2>
+      </div>
+
+      <div class="cards">
+        <article class="pcard">
+          <div class="pcard__tag">Windows Forms</div>
+          <h3>WarehouseMA</h3>
+          <p>Ứng dụng quản lý kho trong tòa nhà: quản lý kho/kệ/hàng hóa, tìm kiếm & lọc, thống kê cơ bản, UI theo role. Đóng góp: thiết kế UI/UX, triển khai màn hình quản lý & luồng CRUD, kiểm thử luồng.</p>
+          <div class="pcard__meta">
+            <span>C#</span><span>SQL Server</span><span>WinForms</span>
+          </div>
+          <div class="pcard__actions">
+            <a class="btn btn--small btn--ghost" href="https://github.com/tuandatpham180104-tech/WarehouseMA" target="_blank" rel="noreferrer">Source</a>
+          </div>
+        </article>
+
+        <article class="pcard">
+          <div class="pcard__tag">Web App</div>
+          <h3>Electronic Store</h3>
+          <p>Web cửa hàng điện tử: danh mục sản phẩm, trang quản lý sản phẩm, validation, phân trang/tìm kiếm, luồng đặt hàng cơ bản. Đóng góp: xây UI, xử lý tương tác form, phối hợp backend để CRUD hoạt động ổn định.</p>
+          <div class="pcard__meta">
+            <span>Laravel</span><span>Bootstrap</span><span>MySQL</span>
+          </div>
+          <div class="pcard__actions">
+            <a class="btn btn--small btn--ghost" href="https://github.com/tuandatpham180104-tech/Web" target="_blank" rel="noreferrer">Source</a>
+          </div>
+        </article>
+
+        <article class="pcard">
+          <div class="pcard__tag">Game</div>
+          <h3>GameDev_CK</h3>
+          <p>Game 2D (Phaser): xây gameplay core, hệ thống scene, input & va chạm, UI HUD/menus, và tối ưu trải nghiệm chơi. Đóng góp: lập trình cơ chế chính, UI, và test/điều chỉnh độ mượt.</p>
+          <div class="pcard__meta">
+            <span>Phaser</span><span>JavaScript</span><span>2D</span>
+          </div>
+          <div class="pcard__actions">
+            <a class="btn btn--small btn--ghost" href="https://github.com/tuandatpham180104-tech/GameDev_CK" target="_blank" rel="noreferrer">Source</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+      <div class="section__head">
+        <h2>Skills</h2>
+      </div>
+
+      <div class="chips" aria-label="Skills">
+        <span class="skill">C#</span>
+        <span class="skill">Java</span>
+        <span class="skill">Python</span>
+        <span class="skill">JavaScript</span>
+        <span class="skill">HTML/CSS</span>
+        <span class="skill">SQL Server</span>
+        <span class="skill">Git</span>
+        <span class="skill">Unity</span>
+        <span class="skill">Bootstrap</span>
+        <span class="skill">Figma</span>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="section__head">
+        <h2>Contact</h2>
+      </div>
+
+      <div class="grid2">
+        <div class="panel">
+          <h3>Let’s talk</h3>
+          <p>Email: <a class="link" href="mailto:tuandatpham180104@gmail.com">tuandatpham180104@gmail.com</a></p>
+          <p>Phone: <a class="link" href="tel:+84769331560">0769 331 560</a></p>
+          <p>GitHub: <a class="link" href="https://github.com/tuandatpham180104-tech" target="_blank" rel="noreferrer">github.com/tuandatpham180104-tech</a></p>
+          <div class="cv-actions">
+            <p>CV:</p>
+            <a class="btn btn--ghost" href="assets/cv/Pham-Tuan-Dat-CV.pdf" target="_blank" rel="noreferrer">
+              View CV
+            </a>
+            <a class="btn btn--primary" href="assets/cv/Pham-Tuan-Dat-CV.pdf" download>
+              Download CV
+            </a>
+          </div>
+        </div>
+
+        
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> Phạm Tuấn Đạt • Built with HTML/CSS/JS</p>
+    </footer>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
